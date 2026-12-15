@@ -328,3 +328,9 @@ Expires  // 强缓存（200 from cache，资源未到期是强制使用缓存，
 Cache-Control  // 强缓存，http1.1，优先级高于Expires
 Last-Modified  // 协商缓存（304，如果强缓存到期，浏览器会向服务端发起http请求，然后服务端告诉浏览器文件未改变，让浏览器使用本地缓存），与If-Modified-Since配合使用（请求时带上，交由服务器判断），存在只跟踪资源变化时间，而不跟踪资源内容是否改变的缺陷
 E-tag  // 协商缓存，http1.1，与If-None-Match配合使用（请求时带上，交由服务器判断），tag实质上是对资源进行MD5编码的hash值
+
+---
+DDNS（dynamic dns，动态域名解析），家庭宽带或部分企业宽带的公网ip通常是动态分配的，重启光猫或过一段时间就会变。如果直接用ip访问家里的nas、远程桌面或自建服务，ip一变就找不到地址了。ddns在设备或路由器上运行一个客户端，检测到ip变化后自动调用dns服务商的api更新记录
+NAT（network address translation，网络地址转换），是一种在ip数据包经过路由器或防火墙时，修改其源ip或目的ip地址的技术。它最核心的作用是让私有网络里的多台设备共享少量公网ip访问互联网，同时隐藏内部网络结构
+NAS（network attached storage，网络附加存储），通过局域网提供文件共享访问服务的存储设备
+WAF（web application firewall，web应用防火墙），专门用来保护网站和web应用，防范sql注入、跨站脚本（xss）等应用层攻击
